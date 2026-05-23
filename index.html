@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeEase | Premium Home Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #eff6ff 0%, #ffffff 100%);
+        }
+
+        .service-card:hover .icon-box {
+            transform: scale(1.1) rotate(5deg);
+            background-color: #2563eb;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 overflow-x-hidden">
+
+<nav class="fixed w-full top-0 z-[100] px-6 py-4">
+    <div class="max-w-6xl mx-auto glass rounded-2xl px-6 py-3 flex justify-between items-center shadow-sm">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-house-chimney text-white text-xs"></i>
+            </div>
+            <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                    HomeEase
+                </span>
+        </div>
+
+        <div class="hidden md:flex items-center gap-8">
+            <a href="admin-login.html" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">Admin</a>
+            <a href="servicer-login.html" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">Services</a>
+            <a href="user-login.html" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">User Portal</a>
+            <button class="bg-slate-900 text-white px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-blue-600 transition-all active:scale-95 shadow-lg shadow-slate-200">
+                Get Started
+            </button>
+        </div>
+
+        <button class="md:hidden text-slate-600">
+            <i class="fa-solid fa-segments text-2xl"></i>
+        </button>
+    </div>
+</nav>
+
+<section class="hero-gradient pt-40 pb-20 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+                <span class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-blue-600 text-xs font-bold uppercase tracking-widest mb-6">
+                    Your Home, Reimagined
+                </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-[1.1] mb-6 text-slate-900">
+                Simplify your <span class="text-blue-600">living</span> space.
+            </h1>
+            <p class="text-lg text-slate-500 mb-10 leading-relaxed max-w-md">
+                Seamlessly connect with top-tier professionals for maintenance, repairs, and aesthetic upgrades.
+            </p>
+            <div class="flex items-center gap-4">
+                <button class="px-8 py-4 bg-blue-600 text-white rounded-2xl font-bold shadow-xl shadow-blue-200 hover:bg-blue-700 transition-all">
+                    Explore Services
+                </button>
+                <button class="p-4 text-slate-600 hover:text-blue-600 transition-colors font-semibold">
+                    How it works <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="services" class="py-24 px-6 max-w-6xl mx-auto">
+    <div class="flex justify-between items-end mb-16">
+        <div>
+            <h2 class="text-3xl font-extrabold mb-4">Our Core Expertise</h2>
+            <p class="text-slate-500">Curated services for the modern homeowner.</p>
+        </div>
+        <a href="#" class="text-blue-600 font-bold hidden md:block">View all categories <i class="fa-solid fa-chevron-right ml-1 text-xs"></i></a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-blue-100 hover:shadow-2xl hover:shadow-blue-50 transition-all duration-300 cursor-pointer">
+            <div class="icon-box w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-blue-600 mb-8 transition-all duration-500">
+                <i class="fa-solid fa-bolt-lightning text-xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 group-hover:text-blue-600 transition-colors">Smart Electrical</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">Automated lighting, panel upgrades, and emergency diagnostic support.</p>
+            <span class="text-xs font-bold text-slate-400 group-hover:text-blue-500 uppercase tracking-tighter transition-colors">Learn More +</span>
+        </div>
+
+        <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-blue-100 hover:shadow-2xl hover:shadow-blue-50 transition-all duration-300 cursor-pointer">
+            <div class="icon-box w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-blue-600 mb-8 transition-all duration-500">
+                <i class="fa-solid fa-faucet-drip text-xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 group-hover:text-blue-600 transition-colors">Modern Plumbing</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">Eco-friendly fixture installations and advanced leak detection systems.</p>
+            <span class="text-xs font-bold text-slate-400 group-hover:text-blue-500 uppercase tracking-tighter transition-colors">Learn More +</span>
+        </div>
+
+        <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-blue-100 hover:shadow-2xl hover:shadow-blue-50 transition-all duration-300 cursor-pointer">
+            <div class="icon-box w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-blue-600 mb-8 transition-all duration-500">
+                <i class="fa-solid fa-paint-roller text-xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 group-hover:text-blue-600 transition-colors">Interior Design</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">Minimalist aesthetic upgrades and premium wall finishing services.</p>
+            <span class="text-xs font-bold text-slate-400 group-hover:text-blue-500 uppercase tracking-tighter transition-colors">Learn More +</span>
+        </div>
+    </div>
+</section>
+
+
+
+</body>
+</html>
